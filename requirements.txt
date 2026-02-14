@@ -1,0 +1,6 @@
+ipykernel
+transformers
+datasets
+peft
+accelerate
+evaluate
